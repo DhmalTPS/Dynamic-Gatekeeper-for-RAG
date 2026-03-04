@@ -42,9 +42,6 @@ The solution combines calibration, likelihood modeling, empirical Bayes prior es
 ├── MixtureModelling.py
 ├── ProperScoreCalibration.py
 ├── KNLPG_A1_Q2.pdf
-├── KNLPG_A1_Q2_001.pdf
-├── KNLPG_A1_Q2_002.pdf
-├── Report.txt
 └── README.md
 ```
 
