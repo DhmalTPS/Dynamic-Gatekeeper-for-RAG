@@ -304,9 +304,3 @@ It performs adaptive evidence-based screening using posterior belief under an ex
 
 Tanmay Pratap Singh  
 IIT Mandi
-
----
-
-# License
-
-For academic submission and educational use.
